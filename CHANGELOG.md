@@ -1,4 +1,16 @@
 
+## 0.13.2 - 2026-12-11
+
+### Documentation
+- Describe maintenance-mode date gating and cover the start bound
+- Add the feature work checkpoint pointer
+
+
+### Fixed
+- Set ndots 2 on API pods
+
+
+
 ## 0.13.1 - 2026-10-29
 
 ### Fixed
